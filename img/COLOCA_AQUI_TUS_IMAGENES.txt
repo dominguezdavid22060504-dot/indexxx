@@ -1,0 +1,1 @@
+Guarda aquí el logotipo como logo-plantel.png y las imágenes tabaco.jpg, alcohol.jpg e inhalables.jpg. Si usas otros nombres, modifica las rutas en los archivos HTML.
