@@ -1,0 +1,28 @@
+ESTRUCTURA DEL SITIO
+index.html       Página principal
+introduce.html   Introducción
+contenido1.html  Qué son las drogas
+contenido2.html  Tabaco
+contenido3.html  Alcohol
+contenido4.html  Inhalables
+conclusion.html  Conclusión
+biblio.html      Bibliografía
+opinion.html     Opinión del equipo y blogs
+formulario.html  Formulario de comentarios
+estilos.css      Hoja de estilos compartida
+img/             Logotipo e imágenes
+video/           Videos
+
+Para abrir: haz doble clic en index.html.
+
+Antes de entregar:
+- Cambia los datos escolares y los nombres de integrantes.
+- Coloca el logotipo oficial en img/logo-plantel.png.
+- Agrega imágenes tabaco.jpg, alcohol.jpg e inhalables.jpg a img/.
+- Agrega video1.mp4, video2.mp4 y video3.mp4 a video/.
+- Agrega audio-prevencion.mp3 a la carpeta principal.
+- Sustituye los enlaces de blogs y el correo del formulario.
+- Revisa que los créditos de las imágenes y videos estén indicados.
+
+Las cifras de la publicación Saber sobre drogas (2018) son históricas.
+El formulario mailto abre el programa de correo y no garantiza envío directo desde la web.

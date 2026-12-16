@@ -1,0 +1,47 @@
+/* ESTILOS PRO - EQUIPO 3 - DROGAS LEGALES */
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#0f1115;color:#e8eaed;line-height:1.75}
+header{background:linear-gradient(180deg,#161a21,#1e232d);border-bottom:1px solid #333;text-align:center;padding:50px 20px 32px}
+header h1{font-size:clamp(1.8rem,5vw,2.9rem);color:#fff;line-height:1.15;letter-spacing:-.5px}
+header p{margin-top:12px;color:#a8adb5}
+header .sub{color:#c8ccd2;max-width:800px;margin:14px auto 0}
+nav{background:#161a21;border-bottom:1px solid #333;position:sticky;top:0;z-index:20}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:4px;padding:10px}
+nav a{color:#d0d3d8;text-decoration:none;padding:8px 13px;border-radius:20px;font-size:.88rem;font-weight:600}
+nav a:hover{background:#2e333b;color:#fff}
+nav a.activo{background:#e8eaed;color:#111}
+main{max-width:960px;margin:0 auto;padding:32px 20px 60px}
+.tarjeta{background:#1a1e26;border:1px solid #2e333b;border-radius:18px;padding:32px;margin-bottom:26px;box-shadow:0 12px 35px rgba(0,0,0,.4)}
+.tarjeta h2{color:#fff;font-size:1.7rem;margin-bottom:14px}
+.tarjeta h3{color:#d6d9de;margin:24px 0 10px;font-size:1.2rem}
+.tarjeta p{margin-bottom:12px;color:#d6d9de}
+.tarjeta ul,.tarjeta ol{margin-left:20px;margin-bottom:12px}
+.tarjeta li{margin-bottom:10px;color:#d6d9de}
+.divisor{border:0;border-top:1px solid #333;margin:26px 0}
+code{background:#2e333b;padding:3px 7px;border-radius:6px}
+.hero{background:linear-gradient(135deg,#262b36,#1a1e26);border:1px solid #333;border-radius:16px;padding:24px;margin:18px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:18px 0}
+.stat{background:#232834;border-radius:14px;padding:18px;text-align:center}
+.stat b{font-size:1.8rem;color:#fff;display:block}
+.stat span{font-size:.88rem;color:#a8adb5}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:16px 0}
+.mini{background:#232834;border:1px solid #333;border-radius:14px;padding:18px}
+.mini b{color:#fff}
+table{width:100%;border-collapse:collapse;margin:14px 0}
+th{background:#262b36;color:#fff;padding:12px;text-align:left}
+td{padding:12px;border-bottom:1px solid #2e333b;vertical-align:top}
+tr:nth-child(even) td{background:#20252e}
+.alerta{background:#2a2615;border-left:4px solid #e8c547;padding:14px 16px;border-radius:10px;margin:16px 0}
+.verde{background:#1a2a22;border-left:4px solid #5cb85c;padding:14px 16px;border-radius:10px;margin:16px 0}
+.rojo{background:#2a1a1a;border-left:4px solid #e05c5c;padding:14px 16px;border-radius:10px;margin:16px 0}
+.media-box{margin-top:22px;text-align:center}
+.media-box img{max-width:100%;border-radius:12px;border:1px solid #333;filter:grayscale(20%)}
+.ref-img{font-size:.85rem;color:#9a9fa7;margin-top:8px}
+.integrantes{background:#262b36;border-left:4px solid #e8eaed;padding:16px 18px;border-radius:10px;margin-top:20px}
+.integrantes p{font-weight:700;color:#fff;margin:0}
+footer{text-align:center;padding:24px;background:#161a21;border-top:1px solid #333;color:#8a8f98;font-size:.88rem}
+input,select,textarea{width:100%;padding:12px;margin:8px 0;background:#262b36;border:1px solid #333;border-radius:10px;color:#fff}
+button.btn{width:100%;padding:14px;background:#e8eaed;border:0;border-radius:50px;font-weight:800;cursor:pointer;color:#111}
+button.btn:hover{background:#fff}
+.texto-animado{animation:entrada .8s ease}
+@keyframes entrada{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
